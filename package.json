@@ -1,0 +1,11 @@
+{
+  "name": "insppector-tester",
+  "version": "1.0.0",
+  "description": "Calculadora sencilla para probar el análisis y monitoreo de repos",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "start": "npx serve ."
+  },
+  "license": "MIT"
+}
